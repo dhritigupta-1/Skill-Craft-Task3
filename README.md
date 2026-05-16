@@ -89,10 +89,6 @@ Through this project, I improved my skills in:
 # 👩‍💻 Author
 
 **Dhriti Gupta**
-
-* GitHub: https://github.com/dhritigupta-1
-* LinkedIn: Add your LinkedIn profile link here
-
 ---
 
 # 📄 License
